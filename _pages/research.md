@@ -36,6 +36,10 @@ nav_order: 1
 <br><span style="font-size: 0.85em; color: var(--global-text-color-light);">with Eleonora Nillesen (UNU-MERIT and Maastricht University), Abdelrahman Nagy (UNU-MERIT and International Initiative for Impact Evaluation), Bruno Crépon (ENSAE and J-PAL) and Ahmad Qutishat</span>
 <br><span style="font-size: 0.85em; color: var(--global-text-color-light);"><em>Policy brief, International Growth Centre, July 2026.</em> <a href="https://www.theigc.org/sites/default/files/2026-08/Mota-Nillesen-Nagy-Crep%C3%B3n-Qutishat-Policy-Brief-July-2026.pdf">[PDF]</a></span>
 
+**[From Savings to Capital: Tax Incentives for Europe's Retail Investors](https://cetex.org/wp-content/uploads/2026/11/Tax-incentives-for-Europes-retail-investors.pdf)**
+<br><span style="font-size: 0.85em; color: var(--global-text-color-light);">with Cathal Coffey (European University Institute), Neïla Khelifi (CETEx), Noémie Le Peuvédic and Pierre Schlosser (European University Institute)</span>
+<br><span style="font-size: 0.85em; color: var(--global-text-color-light);"><em>Policy report, Centre for Economic Transition Expertise (CETEx), London School of Economics and Political Science, November 2026.</em> <a href="https://cetex.org/wp-content/uploads/2026/11/Tax-incentives-for-Europes-retail-investors.pdf">[PDF]</a></span>
+
 ---
 
 ## Theses
