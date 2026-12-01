@@ -1,15 +1,26 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
-nav: false
-nav_order: 6
-calendar: true
+title: Teaching and Supervision
+description: Teaching and student supervision.
+nav: true
+nav_order: 2
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Teaching
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+**Programme and Policy Evaluation**
+<br><span style="font-size: 0.85em; color: var(--global-text-color-light);">Teaching Assistant, PhD, UNU-MERIT / Maastricht University, 2026/27 </span>
 
-{% include courses.liquid %}
+**Public Policy Analysis**
+<br><span style="font-size: 0.85em; color: var(--global-text-color-light);">Teaching Assistant, MSc, UNU-MERIT / Maastricht University, 2026/27 </span>
+
+**Public Economics**
+<br><span style="font-size: 0.85em; color: var(--global-text-color-light);">(Replacement) Teaching Assistant, MSc, UNU-MERIT / Maastricht University, 2025/26 & 2026/27</span>
+
+---
+
+## Supervision
+
+**MSc Thesis Supervision**
+<br><span style="font-size: 0.85em; color: var(--global-text-color-light);"> MSc, UNU-MERIT / Maastricht University, 2025/26</span>
