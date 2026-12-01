@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: Teaching and Supervision
+title: Teaching
 description: Teaching and student supervision.
 nav: true
 nav_order: 2
